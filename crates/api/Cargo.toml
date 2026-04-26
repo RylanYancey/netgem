@@ -1,0 +1,12 @@
+[package]
+name = "api"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+types.path = "../types"
+serde_json.workspace = true
+bytes.workspace = true
+tracing.workspace = true
+serde.workspace = true
+bitvec = "1.0.1"
